@@ -10,13 +10,12 @@ $idUser = (int) ($_SESSION['user']['id'] ?? 0);
 $events = Agenda::upcoming($idUser, 8);
 $today = date('Y-m-d');
 
-$st = db()->prepare("
+$st = db()->query("
   SELECT COALESCE(SUM(total), 0) AS total
   FROM ventas
-  WHERE DATE(fecha) = :today
-    AND estado = 'ENTREGADA'
+  WHERE DATE(fecha) = CURDATE()
+    AND estado <> 'ANULADA'
 ");
-$st->execute([':today' => $today]);
 $todaySales = $st->fetch() ?: ['total' => 0];
 
 $reportKpis = Report::kpis([

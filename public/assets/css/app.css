@@ -5782,3 +5782,231 @@ small,
   line-height: 1.55;
   font-size: .98rem;
 }
+/* =========================================================
+   KARDEX FORCE OVERRIDE - NO BORRAR NADA
+   PEGAR AL FINAL DE public/assets/css/app.css
+   ========================================================= */
+
+html body .products-page.page-fade.kardex-page,
+html body .kardex-page{
+  background: transparent !important;
+}
+
+/* HERO PRINCIPAL */
+html body .products-page.page-fade.kardex-page .module-hero,
+html body .kardex-page .module-hero,
+html body .kardex-page .module-hero.cardx,
+html body .kardex-page .module-hero:is(.module-hero){
+  background:
+    radial-gradient(circle at top right, rgba(119,172,162,.12), transparent 26%),
+    radial-gradient(circle at bottom left, rgba(244,233,205,.14), transparent 24%),
+    linear-gradient(180deg, rgba(255,255,255,.94), rgba(243,248,246,.90)) !important;
+  border: 1px solid rgba(255,255,255,.32) !important;
+  border-radius: 28px !important;
+  box-shadow: 0 18px 48px rgba(0,0,0,.14) !important;
+  overflow: hidden !important;
+}
+
+html body .kardex-page .module-hero > .hd,
+html body .kardex-page .module-hero .hd{
+  background: transparent !important;
+  border-bottom: none !important;
+}
+
+/* BARRA DE FILTROS */
+html body .kardex-page .kardex-topbar,
+html body .kardex-page .kardex-topbar:is(.kardex-topbar){
+  background: linear-gradient(180deg, rgba(242,246,245,.94), rgba(236,242,241,.90)) !important;
+  border: 1px solid rgba(12,20,32,.06) !important;
+  border-radius: 28px !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.55),
+    0 12px 30px rgba(0,0,0,.08) !important;
+}
+
+html body .kardex-page .kardex-topbar .form-control,
+html body .kardex-page .kardex-topbar .form-select,
+html body .kardex-page .kardex-topbar .input-group-text{
+  background: rgba(255,255,255,.82) !important;
+  border: 1px solid rgba(12,20,32,.10) !important;
+  color: #344054 !important;
+  border-radius: 18px !important;
+  box-shadow: none !important;
+}
+
+html body .kardex-page .kardex-topbar .btn,
+html body .kardex-page .kardex-topbar button{
+  border-radius: 18px !important;
+}
+
+/* CHIPS */
+html body .kardex-page .kx-chip,
+html body .kardex-page button.kx-chip,
+html body .kardex-page a.kx-chip{
+  background: rgba(255,255,255,.80) !important;
+  border: 1px solid rgba(12,20,32,.08) !important;
+  color: #49515c !important;
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  box-shadow: none !important;
+}
+
+html body .kardex-page .kx-chip:hover,
+html body .kardex-page .kx-chip.active,
+html body .kardex-page .kx-chip.is-active{
+  background: rgba(255,255,255,.96) !important;
+  color: #1c2430 !important;
+}
+
+/* KPI CARDS DE ARRIBA */
+html body .kardex-page > .row.g-3.mb-4 > div > .cardx,
+html body .kardex-page > .row.g-3.mb-4 > [class*="col"] > .cardx,
+html body .kardex-page .row.g-3.mb-4 > div > .cardx{
+  background: linear-gradient(180deg, rgba(255,255,255,.92), rgba(243,247,246,.88)) !important;
+  border: 1px solid rgba(255,255,255,.30) !important;
+  border-radius: 26px !important;
+  box-shadow: 0 16px 36px rgba(0,0,0,.12) !important;
+  overflow: hidden !important;
+  position: relative !important;
+}
+
+html body .kardex-page > .row.g-3.mb-4 > div > .cardx::before,
+html body .kardex-page > .row.g-3.mb-4 > [class*="col"] > .cardx::before,
+html body .kardex-page .row.g-3.mb-4 > div > .cardx::before{
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  height: 3px !important;
+  background: linear-gradient(90deg, #7cc0b8, #5aa79b, #9fd0c8) !important;
+  opacity: 1 !important;
+}
+
+/* TODAS LAS CARDS DENTRO DEL KARDEX */
+html body .kardex-page .cardx,
+html body .kardex-page .cardx:is(.cardx){
+  background: linear-gradient(180deg, rgba(255,255,255,.93), rgba(244,248,247,.89)) !important;
+  border: 1px solid rgba(255,255,255,.30) !important;
+  border-radius: 28px !important;
+  box-shadow: 0 18px 40px rgba(0,0,0,.14) !important;
+  overflow: hidden !important;
+}
+
+html body .kardex-page .cardx > .hd,
+html body .kardex-page .cardx .hd{
+  background: linear-gradient(180deg, rgba(255,255,255,.72), rgba(245,248,247,.45)) !important;
+  border-bottom: 1px solid rgba(12,20,32,.05) !important;
+}
+
+/* HISTORIAL ITEMS */
+html body .kardex-page .kardex-item,
+html body .kardex-page .accordion-item.kardex-item{
+  background: linear-gradient(180deg, rgba(255,255,255,.88), rgba(243,247,246,.84)) !important;
+  border: 1px solid rgba(12,20,32,.06) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 12px 26px rgba(0,0,0,.08) !important;
+  overflow: hidden !important;
+}
+
+/* TEXTO */
+html body .kardex-page h1,
+html body .kardex-page h2,
+html body .kardex-page h3,
+html body .kardex-page h4,
+html body .kardex-page .title,
+html body .kardex-page .fw-bold,
+html body .kardex-page .kid,
+html body .kardex-page .kx-mini-val{
+  color: #17212b !important;
+}
+
+html body .kardex-page .subtitle,
+html body .kardex-page .small,
+html body .kardex-page small,
+html body .kardex-page .text-muted,
+html body .kardex-page .kdate,
+html body .kardex-page .knote{
+  color: #6c7a86 !important;
+}
+
+/* EVITA FONDO BLANCO PLANO EN SECCIONES */
+html body .kardex-page .row,
+html body .kardex-page .col,
+html body .kardex-page [class*="col-"]{
+  background-color: transparent !important;
+}
+/* =========================================================
+   KARDEX - FONDO GENERAL OSCURO COMO LA CAPTURA
+   PEGAR AL FINAL DE public/assets/css/app.css
+   ========================================================= */
+
+html body,
+html body .layout-shell,
+html body .app-shell,
+html body .content-wrapper,
+html body .main-content,
+html body .page-content{
+  background: linear-gradient(180deg, #0b2230 0%, #071a24 100%) !important;
+}
+
+/* Fondo real del módulo kardex */
+html body .products-page.page-fade.kardex-page,
+html body .kardex-page{
+  background:
+    radial-gradient(circle at top center, rgba(31, 91, 108, .30) 0%, transparent 35%),
+    linear-gradient(180deg, #0a2230 0%, #071923 100%) !important;
+  min-height: 100vh !important;
+  padding-bottom: 32px !important;
+}
+
+/* Quita cualquier fondo blanco/gris de wrappers internos */
+html body .kardex-page > .container,
+html body .kardex-page > .container-fluid,
+html body .kardex-page .module-section,
+html body .kardex-page .page-section,
+html body .kardex-page .content-panel,
+html body .kardex-page .products-shell,
+html body .kardex-page .products-wrap,
+html body .kardex-page .products-content,
+html body .kardex-page .row,
+html body .kardex-page [class*="col-"]{
+  background-color: transparent !important;
+}
+
+/* Por si algún pseudo-elemento mete la capa clara */
+html body .kardex-page::before,
+html body .kardex-page::after,
+html body .kardex-page .module-hero::before,
+html body .kardex-page .module-hero::after{
+  background-image: none !important;
+}
+
+/* Opcional: deja las cards flotando mejor sobre fondo oscuro */
+html body .kardex-page .module-hero,
+html body .kardex-page .cardx,
+html body .kardex-page .kardex-item{
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* ===== KARDEX FIX FONDO ===== */
+
+/* ===== KARDEX FONDO SUAVE ===== */
+
+.kardex-page .cardx{
+  background: rgba(255,255,255,.80) !important;
+  backdrop-filter: blur(12px) !important;
+}
+/* ===== FIX KARDEX FONDO ===== */
+
+.kardex-page{
+  background: transparent !important;
+}
+
+.kardex-page .cardx{
+  background: linear-gradient(180deg,#ffffffcc,#f7faf9e6) !important;
+}
+
+.content{
+  background: transparent !important;
+}
